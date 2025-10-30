@@ -1,0 +1,2 @@
+# Mine-server
+Bora jogar 
